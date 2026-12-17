@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Чат поддержки</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/chat.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Чат поддержки</h1>
+      <button id="clear" type="button">Очистить чат</button>
+    </header>
+    <ul id="messages" role="log" aria-label="Сообщения"></ul>
+    <p id="status" role="status"></p>
+    <form>
+      <label for="message">Твоё сообщение</label>
+      <div>
+        <input id="message" maxlength="500" required placeholder="Например, как оформить возврат?">
+        <button id="send">Отправить</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
